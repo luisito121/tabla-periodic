@@ -1,0 +1,53 @@
+import React from 'react';
+import { Helmet } from 'react-helmet';
+import HomePage from '@/pages/HomePage';
+import PeriodicTablePage from '@/pages/PeriodicTablePage';
+import ElementDetailPage from '@/pages/ElementDetailPage';
+import QuizPage from '@/pages/QuizPage';
+import { Toaster } from '@/components/ui/toaster';
+
+function App() {
+  const [currentPage, setCurrentPage] = React.useState('home');
+  const [selectedElement, setSelectedElement] = React.useState(null);
+
+  const navigateToTable = () => setCurrentPage('table');
+  const navigateToHome = () => setCurrentPage('home');
+  const navigateToElement = (element) => {
+    setSelectedElement(element);
+    setCurrentPage('element');
+  };
+  const navigateToQuiz = (element) => {
+    setSelectedElement(element);
+    setCurrentPage('quiz');
+  };
+
+  return (
+    <>
+      <Helmet>
+        <title>Química Interactiva - Tabla Periódica Educativa</title>
+        <meta name="description" content="Explora los 118 elementos químicos de forma interactiva. Aprende sobre sus propiedades, usos y pon a prueba tus conocimientos con el Modo Kiss." />
+      </Helmet>
+      
+      <div className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900">
+        {currentPage === 'home' && <HomePage onStart={navigateToTable} />}
+        {currentPage === 'table' && <PeriodicTablePage onElementClick={navigateToElement} />}
+        {currentPage === 'element' && (
+          <ElementDetailPage 
+            element={selectedElement} 
+            onBack={navigateToTable}
+            onQuizStart={navigateToQuiz}
+          />
+        )}
+        {currentPage === 'quiz' && (
+          <QuizPage 
+            element={selectedElement}
+            onBack={() => navigateToElement(selectedElement)}
+          />
+        )}
+        <Toaster />
+      </div>
+    </>
+  );
+}
+
+export default App;

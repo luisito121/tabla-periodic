@@ -1,0 +1,16 @@
+export const getElementColor = (classification) => {
+  const colors = {
+    'alkali metal': '#FF6B6B',
+    'alkaline earth metal': '#FFD93D',
+    'transition metal': '#6BCF7F',
+    'post-transition metal': '#4ECDC4',
+    'metalloid': '#95E1D3',
+    'nonmetal': '#A8E6CF',
+    'halogen': '#C7CEEA',
+    'noble gas': '#B4A7D6',
+    'lanthanide': '#F9A8D4',
+    'actinide': '#FDA4AF',
+  };
+  
+  return colors[classification] || '#9CA3AF';
+};

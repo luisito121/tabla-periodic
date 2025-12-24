@@ -1,0 +1,1555 @@
+export const elements = [
+  // Period 1
+  {
+    atomicNumber: 1,
+    symbol: 'H',
+    name: 'Hidrógeno',
+    atomicMass: '1.008',
+    classification: 'nonmetal',
+    image: 'https://images.unsplash.com/photo-1534234828563-023c91a0c497?q=80&w=1000&auto=format&fit=crop',
+    description: 'El elemento más simple y abundante del universo. En la Tierra es un gas incoloro, inodoro y altamente inflamable.',
+    naturalOccurrence: 'Se encuentra en el agua, en casi todas las moléculas orgánicas y en las estrellas como nuestro Sol.',
+    realLifeUses: 'Combustible para cohetes, refinación de petróleo, producción de amoníaco y futura energía limpia.',
+    gridColumn: '1',
+    gridRow: '1'
+  },
+  {
+    atomicNumber: 2,
+    symbol: 'He',
+    name: 'Helio',
+    atomicMass: '4.003',
+    classification: 'noble gas',
+    image: 'https://images.unsplash.com/photo-1535295972055-1c762f4483e5?q=80&w=1000&auto=format&fit=crop',
+    description: 'Un gas noble inerte, el segundo elemento más ligero. No reacciona con nada y es seguro de inhalar en pequeñas cantidades (aunque cambia la voz).',
+    naturalOccurrence: 'Se extrae de depósitos de gas natural bajo tierra, producto de la desintegración radiactiva.',
+    realLifeUses: 'Llenado de globos, enfriamiento de imanes de resonancia magnética (MRI) y buceo profundo.',
+    gridColumn: '18',
+    gridRow: '1'
+  },
+
+  // Period 2
+  {
+    atomicNumber: 3,
+    symbol: 'Li',
+    name: 'Litio',
+    atomicMass: '6.941',
+    classification: 'alkali metal',
+    image: 'https://images.unsplash.com/photo-1618197793744-84d52d921768?q=80&w=1000&auto=format&fit=crop',
+    description: 'El metal más ligero de todos. Es suave, blanco plateado y muy reactivo con el agua.',
+    naturalOccurrence: 'Se encuentra en salmueras de lagos salados y en minerales de pegmatita.',
+    realLifeUses: 'Baterías recargables para teléfonos y autos eléctricos, tratamiento del trastorno bipolar y grasas lubricantes.',
+    gridColumn: '1',
+    gridRow: '2'
+  },
+  {
+    atomicNumber: 4,
+    symbol: 'Be',
+    name: 'Berilio',
+    atomicMass: '9.012',
+    classification: 'alkaline earth metal',
+    image: 'https://images.unsplash.com/photo-1599813350731-50e5868bd370?q=80&w=1000&auto=format&fit=crop',
+    description: 'Un metal gris acero, fuerte, ligero y quebradizo. Es tóxico si se inhala su polvo.',
+    naturalOccurrence: 'Se encuentra en piedras preciosas como esmeraldas y aguamarinas (berilo).',
+    realLifeUses: 'Piezas aeroespaciales, ventanas para tubos de rayos X y herramientas que no producen chispas.',
+    gridColumn: '2',
+    gridRow: '2'
+  },
+  {
+    atomicNumber: 5,
+    symbol: 'B',
+    name: 'Boro',
+    atomicMass: '10.81',
+    classification: 'metalloid',
+    image: 'https://images.unsplash.com/photo-1590416972886-0952d7667329?q=80&w=1000&auto=format&fit=crop',
+    description: 'Un metaloide duro y negro. Es un nutriente vital para las plantas pero tóxico en exceso.',
+    naturalOccurrence: 'Se encuentra en minerales de borato en lechos de lagos secos, como en Turquía y California.',
+    realLifeUses: 'Vidrio resistente al calor (Pyrex), detergentes, insecticidas y palos de golf.',
+    gridColumn: '13',
+    gridRow: '2'
+  },
+  {
+    atomicNumber: 6,
+    symbol: 'C',
+    name: 'Carbono',
+    atomicMass: '12.011',
+    classification: 'nonmetal',
+    image: 'https://images.unsplash.com/photo-1616401776146-2495d4d3d8db?q=80&w=1000&auto=format&fit=crop',
+    description: 'La base de la vida. Puede ser negro y suave (grafito) o transparente y duro (diamante).',
+    naturalOccurrence: 'Presente en todos los seres vivos, carbón, petróleo y diamantes naturales.',
+    realLifeUses: 'Combustibles fósiles, plásticos, acero, fibra de carbono, joyería y filtrado de agua.',
+    gridColumn: '14',
+    gridRow: '2'
+  },
+  {
+    atomicNumber: 7,
+    symbol: 'N',
+    name: 'Nitrógeno',
+    atomicMass: '14.007',
+    classification: 'nonmetal',
+    image: 'https://images.unsplash.com/photo-1532635241-17e820acc59f?q=80&w=1000&auto=format&fit=crop',
+    description: 'Gas incoloro e inodoro que constituye la mayor parte de nuestra atmósfera. Es esencial para el ADN.',
+    naturalOccurrence: 'Constituye el 78% del aire de la Tierra y se encuentra en todos los organismos vivos.',
+    realLifeUses: 'Fertilizantes para agricultura, conservación de alimentos y congelación rápida (nitrógeno líquido).',
+    gridColumn: '15',
+    gridRow: '2'
+  },
+  {
+    atomicNumber: 8,
+    symbol: 'O',
+    name: 'Oxígeno',
+    atomicMass: '15.999',
+    classification: 'nonmetal',
+    image: 'https://images.unsplash.com/photo-1527668752968-14dc70a27c95?q=80&w=1000&auto=format&fit=crop',
+    description: 'Gas vital y altamente reactivo. Sin él, no podríamos respirar ni habría fuego.',
+    naturalOccurrence: '21% de la atmósfera, componente principal del agua y de las rocas de la corteza terrestre.',
+    realLifeUses: 'Respiración médica, producción de acero, soldadura y propulsión de cohetes.',
+    gridColumn: '16',
+    gridRow: '2'
+  },
+  {
+    atomicNumber: 9,
+    symbol: 'F',
+    name: 'Flúor',
+    atomicMass: '18.998',
+    classification: 'halogen',
+    image: 'https://images.unsplash.com/photo-1550989460-0adf9ea622e2?q=80&w=1000&auto=format&fit=crop',
+    description: 'El elemento más reactivo de todos. Es un gas amarillo pálido muy peligroso en estado puro.',
+    naturalOccurrence: 'Se encuentra en minerales como la fluorita y la criolita.',
+    realLifeUses: 'Pasta de dientes (fluoruro), recubrimientos antiadherentes (Teflón) y grabado de vidrio.',
+    gridColumn: '17',
+    gridRow: '2'
+  },
+  {
+    atomicNumber: 10,
+    symbol: 'Ne',
+    name: 'Neón',
+    atomicMass: '20.180',
+    classification: 'noble gas',
+    image: 'https://images.unsplash.com/photo-1563245372-f21724e3856d?q=80&w=1000&auto=format&fit=crop',
+    description: 'Gas noble famoso por su brillo rojo anaranjado cuando se electrifica.',
+    naturalOccurrence: 'Muy raro en la Tierra, pero el quinto elemento más abundante en el universo.',
+    realLifeUses: 'Letreros luminosos publicitarios, láseres de helio-neón y refrigeración criogénica.',
+    gridColumn: '18',
+    gridRow: '2'
+  },
+
+  // Period 3
+  {
+    atomicNumber: 11,
+    symbol: 'Na',
+    name: 'Sodio',
+    atomicMass: '22.990',
+    classification: 'alkali metal',
+    image: 'https://images.unsplash.com/photo-1518133835878-5a93cc3f89e5?q=80&w=1000&auto=format&fit=crop',
+    description: 'Metal blando que explota en contacto con el agua. Vital para los nervios humanos.',
+    naturalOccurrence: 'Muy común en la sal de mesa (cloruro de sodio) y minerales de sosa.',
+    realLifeUses: 'Condimento de alimentos, lámparas de alumbrado público (luz amarilla) y fabricación de papel.',
+    gridColumn: '1',
+    gridRow: '3'
+  },
+  {
+    atomicNumber: 12,
+    symbol: 'Mg',
+    name: 'Magnesio',
+    atomicMass: '24.305',
+    classification: 'alkaline earth metal',
+    image: 'https://images.unsplash.com/photo-1498330177096-689e3fb901ca?q=80&w=1000&auto=format&fit=crop',
+    description: 'Metal ligero que arde con una luz blanca cegadora. Esencial para la clorofila en plantas.',
+    naturalOccurrence: 'Se extrae del agua de mar y de minerales como la dolomita y magnesita.',
+    realLifeUses: 'Aleaciones ligeras para autos, fuegos artificiales, medicina (leche de magnesia) y laptops.',
+    gridColumn: '2',
+    gridRow: '3'
+  },
+  {
+    atomicNumber: 13,
+    symbol: 'Al',
+    name: 'Aluminio',
+    atomicMass: '26.982',
+    classification: 'post-transition metal',
+    image: 'https://images.unsplash.com/photo-1613665813446-82a78c468a1d?q=80&w=1000&auto=format&fit=crop',
+    description: 'Metal plateado, ligero y resistente a la corrosión. Es el metal más abundante en la corteza.',
+    naturalOccurrence: 'No se encuentra libre, sino en minerales como la bauxita.',
+    realLifeUses: 'Latas de bebidas, papel de aluminio, aviones, bicicletas y marcos de ventanas.',
+    gridColumn: '13',
+    gridRow: '3'
+  },
+  {
+    atomicNumber: 14,
+    symbol: 'Si',
+    name: 'Silicio',
+    atomicMass: '28.085',
+    classification: 'metalloid',
+    image: 'https://images.unsplash.com/photo-1555616635-64018d387a68?q=80&w=1000&auto=format&fit=crop',
+    description: 'El segundo elemento más abundante en la corteza. Es un semiconductor clave para la tecnología.',
+    naturalOccurrence: 'Se encuentra en la arena (sílice), cuarzo, granito y arcilla.',
+    realLifeUses: 'Chips de computadora, paneles solares, vidrio, cemento y siliconas.',
+    gridColumn: '14',
+    gridRow: '3'
+  },
+  {
+    atomicNumber: 15,
+    symbol: 'P',
+    name: 'Fósforo',
+    atomicMass: '30.974',
+    classification: 'nonmetal',
+    image: 'https://images.unsplash.com/photo-1596796285324-1925b6a71399?q=80&w=1000&auto=format&fit=crop',
+    description: 'No metal que brilla en la oscuridad (en su forma blanca). Esencial para la vida y los huesos.',
+    naturalOccurrence: 'Se extrae de rocas fosfóricas; nunca se encuentra libre en la naturaleza.',
+    realLifeUses: 'Fertilizantes agrícolas, cerillas, detergentes y pantallas de TV antiguas.',
+    gridColumn: '15',
+    gridRow: '3'
+  },
+  {
+    atomicNumber: 16,
+    symbol: 'S',
+    name: 'Azufre',
+    atomicMass: '32.06',
+    classification: 'nonmetal',
+    image: 'https://images.unsplash.com/photo-1601235326848-0d1997d9c6c5?q=80&w=1000&auto=format&fit=crop',
+    description: 'Sólido amarillo con olor característico (a "huevo podrido" al combinarse).',
+    naturalOccurrence: 'Se encuentra cerca de volcanes y fuentes termales, y en minerales de sulfuro.',
+    realLifeUses: 'Ácido sulfúrico (el químico más producido), vulcanización de caucho y fungicidas.',
+    gridColumn: '16',
+    gridRow: '3'
+  },
+  {
+    atomicNumber: 17,
+    symbol: 'Cl',
+    name: 'Cloro',
+    atomicMass: '35.45',
+    classification: 'halogen',
+    image: 'https://images.unsplash.com/photo-1574910323334-3152140c83a7?q=80&w=1000&auto=format&fit=crop',
+    description: 'Gas amarillo-verdoso tóxico e irritante, pero excelente desinfectante.',
+    naturalOccurrence: 'Abundante en la sal marina (cloruro de sodio) y depósitos de sal gema.',
+    realLifeUses: 'Potabilización de agua, piscinas, blanqueadores, plásticos (PVC) y desinfectantes.',
+    gridColumn: '17',
+    gridRow: '3'
+  },
+  {
+    atomicNumber: 18,
+    symbol: 'Ar',
+    name: 'Argón',
+    atomicMass: '39.948',
+    classification: 'noble gas',
+    image: 'https://images.unsplash.com/photo-1497436072909-60f360e1d4b0?q=80&w=1000&auto=format&fit=crop', // Welding context
+    description: 'El gas noble más común en la Tierra. Incoloro e inerte.',
+    naturalOccurrence: 'Constituye casi el 1% de la atmósfera terrestre.',
+    realLifeUses: 'Relleno de bombillas incandescentes, soldadura por arco y aislamiento de ventanas.',
+    gridColumn: '18',
+    gridRow: '3'
+  },
+
+  // Period 4
+  {
+    atomicNumber: 19,
+    symbol: 'K',
+    name: 'Potasio',
+    atomicMass: '39.098',
+    classification: 'alkali metal',
+    image: 'https://images.unsplash.com/photo-1615486511484-92e590508a68?q=80&w=1000&auto=format&fit=crop',
+    description: 'Metal blando y plateado, vital para la función nerviosa y cardíaca.',
+    naturalOccurrence: 'Se encuentra en minerales como la silvita y en cenizas vegetales (potasa).',
+    realLifeUses: 'Fertilizantes NPK, jabones líquidos, vidrio y esencial en la dieta humana (bananas).',
+    gridColumn: '1',
+    gridRow: '4'
+  },
+  {
+    atomicNumber: 20,
+    symbol: 'Ca',
+    name: 'Calcio',
+    atomicMass: '40.078',
+    classification: 'alkaline earth metal',
+    image: 'https://images.unsplash.com/photo-1560674457-12073ed6fae6?q=80&w=1000&auto=format&fit=crop',
+    description: 'Metal grisáceo, el quinto más abundante. Componente estructural de la vida.',
+    naturalOccurrence: 'Presente en piedra caliza, tiza, mármol, conchas marinas, huesos y dientes.',
+    realLifeUses: 'Cemento y hormigón, producción de queso, suplementos dietéticos y refinado de metales.',
+    gridColumn: '2',
+    gridRow: '4'
+  },
+  {
+    atomicNumber: 21,
+    symbol: 'Sc',
+    name: 'Escandio',
+    atomicMass: '44.956',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1629814497332-68c819446f2c?q=80&w=1000&auto=format&fit=crop', // Metallic abstract
+    description: 'Metal ligero y blando, históricamente raro pero útil en aleaciones.',
+    naturalOccurrence: 'Se encuentra en minerales raros de Escandinavia y como subproducto del uranio.',
+    realLifeUses: 'Aleaciones de aluminio para bates de béisbol y bicicletas de alta gama, luces de estadios.',
+    gridColumn: '3',
+    gridRow: '4'
+  },
+  {
+    atomicNumber: 22,
+    symbol: 'Ti',
+    name: 'Titanio',
+    atomicMass: '47.867',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1549144511-30852b39f703?q=80&w=1000&auto=format&fit=crop', // Aerospace/Metal
+    description: 'Metal legendario por ser tan fuerte como el acero pero mucho más ligero.',
+    naturalOccurrence: 'Común en minerales como rutilo e ilmenita; presente en casi todas las rocas ígneas.',
+    realLifeUses: 'Prótesis médicas e implantes dentales, aviones, palos de golf y pintura blanca (dióxido de titanio).',
+    gridColumn: '4',
+    gridRow: '4'
+  },
+  {
+    atomicNumber: 23,
+    symbol: 'V',
+    name: 'Vanadio',
+    atomicMass: '50.942',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?q=80&w=1000&auto=format&fit=crop', // Tools/Wrench
+    description: 'Metal duro y gris plateado que añade gran resistencia al acero.',
+    naturalOccurrence: 'Se encuentra en cerca de 65 minerales diferentes y en depósitos de combustibles fósiles.',
+    realLifeUses: 'Herramientas de acero de alta velocidad, llaves inglesas, resortes y baterías de flujo.',
+    gridColumn: '5',
+    gridRow: '4'
+  },
+  {
+    atomicNumber: 24,
+    symbol: 'Cr',
+    name: 'Cromo',
+    atomicMass: '51.996',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1535650116805-442462947b19?q=80&w=1000&auto=format&fit=crop', // Chrome bumper/shiny
+    description: 'Metal duro y brillante, famoso por su resistencia a la corrosión y brillo espejo.',
+    naturalOccurrence: 'Se extrae principalmente del mineral cromita.',
+    realLifeUses: 'Acero inoxidable (le da el brillo), cromado de autos, curtido de cuero y pigmentos.',
+    gridColumn: '6',
+    gridRow: '4'
+  },
+  {
+    atomicNumber: 25,
+    symbol: 'Mn',
+    name: 'Manganeso',
+    atomicMass: '54.938',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1629232971358-154d89659424?q=80&w=1000&auto=format&fit=crop', // Rocks/Metal
+    description: 'Metal gris-blanco, duro y muy frágil. Esencial para fabricar acero fuerte.',
+    naturalOccurrence: 'Se encuentra en nódulos en el fondo del océano y en minerales como la pirolusita.',
+    realLifeUses: 'Producción de acero, rieles de tren, cajas fuertes, pilas alcalinas y fertilizantes.',
+    gridColumn: '7',
+    gridRow: '4'
+  },
+  {
+    atomicNumber: 26,
+    symbol: 'Fe',
+    name: 'Hierro',
+    atomicMass: '55.845',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1516675302207-722c37ce2c71?q=80&w=1000&auto=format&fit=crop',
+    description: 'El rey de los metales. Es magnético y la base de la civilización industrial.',
+    naturalOccurrence: 'Es el metal más abundante en la Tierra (por masa), formando gran parte del núcleo.',
+    realLifeUses: 'Estructuras de edificios, vehículos, imanes y transporte de oxígeno en la sangre (hemoglobina).',
+    gridColumn: '8',
+    gridRow: '4'
+  },
+  {
+    atomicNumber: 27,
+    symbol: 'Co',
+    name: 'Cobalto',
+    atomicMass: '58.933',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1596484552993-8b77d6438096?q=80&w=1000&auto=format&fit=crop', // Blue pigment/glass
+    description: 'Metal duro y ferromagnético, famoso por sus pigmentos azules intensos.',
+    naturalOccurrence: 'Generalmente se obtiene como subproducto de la minería de níquel y cobre.',
+    realLifeUses: 'Baterías de litio, imanes potentes (Alnico), pigmentos para vidrio (Azul Cobalto) y turbinas.',
+    gridColumn: '9',
+    gridRow: '4'
+  },
+  {
+    atomicNumber: 28,
+    symbol: 'Ni',
+    name: 'Níquel',
+    atomicMass: '58.693',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1616423661852-c0e865619175?q=80&w=1000&auto=format&fit=crop', // Coins
+    description: 'Metal blanco plateado, duro y resistente a la oxidación.',
+    naturalOccurrence: 'Se encuentra en meteoritos y en minerales terrestres combinados con hierro.',
+    realLifeUses: 'Monedas, acero inoxidable, baterías recargables, cuerdas de guitarra y recubrimientos.',
+    gridColumn: '10',
+    gridRow: '4'
+  },
+  {
+    atomicNumber: 29,
+    symbol: 'Cu',
+    name: 'Cobre',
+    atomicMass: '63.546',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1605557202138-097824c3f2d4?q=80&w=1000&auto=format&fit=crop',
+    description: 'Metal rojizo, dúctil y el segundo mejor conductor eléctrico después de la plata.',
+    naturalOccurrence: 'A veces se encuentra en estado puro (nativo) o en minerales como calcopirita y malaquita.',
+    realLifeUses: 'Cables eléctricos, tuberías de agua, monedas, estatuas y aleaciones (bronce y latón).',
+    gridColumn: '11',
+    gridRow: '4'
+  },
+  {
+    atomicNumber: 30,
+    symbol: 'Zn',
+    name: 'Zinc',
+    atomicMass: '65.38',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1582298918454-94b293527a29?q=80&w=1000&auto=format&fit=crop', // Galvanized steel texture
+    description: 'Metal gris azulado que protege a otros metales de la corrosión.',
+    naturalOccurrence: 'Se extrae principalmente del mineral esfalerita.',
+    realLifeUses: 'Galvanizado de acero (protección), latón, baterías, protector solar y monedas.',
+    gridColumn: '12',
+    gridRow: '4'
+  },
+  {
+    atomicNumber: 31,
+    symbol: 'Ga',
+    name: 'Galio',
+    atomicMass: '69.723',
+    classification: 'post-transition metal',
+    image: 'https://images.unsplash.com/photo-1599583626252-793547285514?q=80&w=1000&auto=format&fit=crop', // Liquid metal in hand concept
+    description: 'Metal plateado que se derrite en la palma de tu mano (punto de fusión ~30°C).',
+    naturalOccurrence: 'No existe libre; se extrae como subproducto del aluminio y zinc.',
+    realLifeUses: 'Semiconductores, LEDs azules, láseres y termómetros médicos modernos.',
+    gridColumn: '13',
+    gridRow: '4'
+  },
+  {
+    atomicNumber: 32,
+    symbol: 'Ge',
+    name: 'Germanio',
+    atomicMass: '72.63',
+    classification: 'metalloid',
+    image: 'https://images.unsplash.com/photo-1623945244585-79a617757343?q=80&w=1000&auto=format&fit=crop', // Lens/fiber optics
+    description: 'Metaloide gris blanquecino, similar al silicio, transparente a la luz infrarroja.',
+    naturalOccurrence: 'Raro en alta concentración, se obtiene del refinado de zinc y cenizas de carbón.',
+    realLifeUses: 'Fibra óptica, lentes de visión nocturna, electrónica de alta velocidad y paneles solares.',
+    gridColumn: '14',
+    gridRow: '4'
+  },
+  {
+    atomicNumber: 33,
+    symbol: 'As',
+    name: 'Arsénico',
+    atomicMass: '74.922',
+    classification: 'metalloid',
+    image: 'https://images.unsplash.com/photo-1616166318991-64d858343516?q=80&w=1000&auto=format&fit=crop', // Poison/Warning symbol concept or mineral
+    description: 'Metaloide famoso por ser un veneno histórico, pero con usos tecnológicos.',
+    naturalOccurrence: 'Se encuentra en minerales asociado con azufre y metales.',
+    realLifeUses: 'Semiconductores, conservantes de madera (histórico), aleaciones de plomo y venenos.',
+    gridColumn: '15',
+    gridRow: '4'
+  },
+  {
+    atomicNumber: 34,
+    symbol: 'Se',
+    name: 'Selenio',
+    atomicMass: '78.971',
+    classification: 'nonmetal',
+    image: 'https://images.unsplash.com/photo-1632832873172-132d73f4e2f9?q=80&w=1000&auto=format&fit=crop', // Red powder/glass
+    description: 'Sólido que conduce la electricidad mejor cuando le da la luz.',
+    naturalOccurrence: 'Raro en estado nativo, se obtiene del refinado de cobre.',
+    realLifeUses: 'Fotocopiadoras, células solares, champús anticaspa y vidrio rojo (semáforos).',
+    gridColumn: '16',
+    gridRow: '4'
+  },
+  {
+    atomicNumber: 35,
+    symbol: 'Br',
+    name: 'Bromo',
+    atomicMass: '79.904',
+    classification: 'halogen',
+    image: 'https://images.unsplash.com/photo-1621255577660-316382022d4f?q=80&w=1000&auto=format&fit=crop', // Dark liquid in flask
+    description: 'El único no metal líquido a temperatura ambiente. Es rojo oscuro, humeante y tóxico.',
+    naturalOccurrence: 'Se extrae de salmueras naturales y del agua del Mar Muerto.',
+    realLifeUses: 'Retardantes de llama, pesticidas agrícolas, fluidos de perforación y fotografía antigua.',
+    gridColumn: '17',
+    gridRow: '4'
+  },
+  {
+    atomicNumber: 36,
+    symbol: 'Kr',
+    name: 'Kriptón',
+    atomicMass: '83.798',
+    classification: 'noble gas',
+    image: 'https://images.unsplash.com/photo-1504905185360-15df61286395?q=80&w=1000&auto=format&fit=crop', // Flash photography light
+    description: 'Gas noble incoloro, famoso por los cómics pero muy real. Brilla blanco puro con electricidad.',
+    naturalOccurrence: 'Traza muy rara en la atmósfera terrestre.',
+    realLifeUses: 'Flashes fotográficos de alta velocidad, bombillas fluorescentes y láseres médicos.',
+    gridColumn: '18',
+    gridRow: '4'
+  },
+
+  // Period 5
+  {
+    atomicNumber: 37,
+    symbol: 'Rb',
+    name: 'Rubidio',
+    atomicMass: '85.468',
+    classification: 'alkali metal',
+    image: 'https://images.unsplash.com/photo-1576404285160-c24734893708?q=80&w=1000&auto=format&fit=crop', // Lab glass/chemical
+    description: 'Metal muy blando y reactivo que se inflama espontáneamente en el aire.',
+    naturalOccurrence: 'Se encuentra como impureza en minerales de potasio y litio.',
+    realLifeUses: 'Relojes atómicos precisos, células fotoeléctricas, fuegos artificiales (color púrpura) y medicina.',
+    gridColumn: '1',
+    gridRow: '5'
+  },
+  {
+    atomicNumber: 38,
+    symbol: 'Sr',
+    name: 'Estroncio',
+    atomicMass: '87.62',
+    classification: 'alkaline earth metal',
+    image: 'https://images.unsplash.com/photo-1467545934148-d362145373dd?q=80&w=1000&auto=format&fit=crop', // Red fireworks
+    description: 'Metal blando y plateado que reacciona vigorosamente con el agua.',
+    naturalOccurrence: 'Minerales celestina y estroncianita.',
+    realLifeUses: 'El color rojo intenso en los fuegos artificiales, bengalas de emergencia y, antiguamente, vidrio de TV.',
+    gridColumn: '2',
+    gridRow: '5'
+  },
+  {
+    atomicNumber: 39,
+    symbol: 'Y',
+    name: 'Itrio',
+    atomicMass: '88.906',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1596566795499-270b79873426?q=80&w=1000&auto=format&fit=crop', // Red LED/Laser
+    description: 'Metal de transición plateado, a menudo clasificado como tierra rara.',
+    naturalOccurrence: 'Se encuentra en minerales de tierras raras como la monacita.',
+    realLifeUses: 'LEDs rojos, fósforos para pantallas, lentes de cámara y superconductores.',
+    gridColumn: '3',
+    gridRow: '5'
+  },
+  {
+    atomicNumber: 40,
+    symbol: 'Zr',
+    name: 'Circonio',
+    atomicMass: '91.224',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1615486005719-79848f57dc4e?q=80&w=1000&auto=format&fit=crop', // Fake diamond/gem
+    description: 'Metal resistente a la corrosión, famoso por sus gemas sintéticas (circonitas).',
+    naturalOccurrence: 'Mineral circón, muy resistente a la erosión.',
+    realLifeUses: 'Recubrimiento de combustible nuclear, joyería (circonita cúbica), implantes y cuchillos de cerámica.',
+    gridColumn: '4',
+    gridRow: '5'
+  },
+  {
+    atomicNumber: 41,
+    symbol: 'Nb',
+    name: 'Niobio',
+    atomicMass: '92.906',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1558231934-453086eb01e0?q=80&w=1000&auto=format&fit=crop', // Anodized metal colors
+    description: 'Metal dúctil que adquiere colores iridiscentes cuando se oxida.',
+    naturalOccurrence: 'Mineral columbita, a menudo junto al tantalio.',
+    realLifeUses: 'Aleaciones superconductoras para imanes de MRI, acero para tuberías y joyería hipoalergénica.',
+    gridColumn: '5',
+    gridRow: '5'
+  },
+  {
+    atomicNumber: 42,
+    symbol: 'Mo',
+    name: 'Molibdeno',
+    atomicMass: '95.95',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1619552391060-61d061557003?q=80&w=1000&auto=format&fit=crop', // Lubricant/dark grease
+    description: 'Metal plateado con un punto de fusión muy alto.',
+    naturalOccurrence: 'Mineral molibdenita.',
+    realLifeUses: 'Aleaciones de acero ultra resistentes, lubricantes de alta temperatura y piezas de misiles.',
+    gridColumn: '6',
+    gridRow: '5'
+  },
+  {
+    atomicNumber: 43,
+    symbol: 'Tc',
+    name: 'Tecnecio',
+    atomicMass: '[98]',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1576086213369-97a306d36557?q=80&w=1000&auto=format&fit=crop', // Medical imaging abstract
+    description: 'El primer elemento creado artificialmente. Es radiactivo y no tiene isótopos estables.',
+    naturalOccurrence: 'Extremadamente raro en la naturaleza; se produce en reactores nucleares.',
+    realLifeUses: 'Diagnóstico médico por imagen (gammagrafías óseas y cardíacas) y trazador radiactivo.',
+    gridColumn: '7',
+    gridRow: '5'
+  },
+  {
+    atomicNumber: 44,
+    symbol: 'Ru',
+    name: 'Rutenio',
+    atomicMass: '101.07',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1605650125553-7394eb11e247?q=80&w=1000&auto=format&fit=crop', // Circuit board detail
+    description: 'Metal duro y blanco del grupo del platino. Muy raro.',
+    naturalOccurrence: 'Se encuentra en minerales de platino en los Montes Urales y América.',
+    realLifeUses: 'Contactos eléctricos resistentes al desgaste, puntas de plumas estilográficas y catalizadores.',
+    gridColumn: '8',
+    gridRow: '5'
+  },
+  {
+    atomicNumber: 45,
+    symbol: 'Rh',
+    name: 'Rodio',
+    atomicMass: '102.91',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1628151016140-5e3e23933c02?q=80&w=1000&auto=format&fit=crop', // Shiny jewelry ring
+    description: 'El metal precioso más caro y reflectante. Extremadamente resistente.',
+    naturalOccurrence: 'Mezclado con otros metales del grupo del platino.',
+    realLifeUses: 'Catalizadores de automóviles (para reducir polución), joyería de alta gama y espejos de reflectores.',
+    gridColumn: '9',
+    gridRow: '5'
+  },
+  {
+    atomicNumber: 46,
+    symbol: 'Pd',
+    name: 'Paladio',
+    atomicMass: '106.42',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1563294326-89689531878d?q=80&w=1000&auto=format&fit=crop', // Car exhaust part
+    description: 'Metal blanco plateado que puede absorber 900 veces su volumen en hidrógeno.',
+    naturalOccurrence: 'Raro, asociado a depósitos de platino y níquel.',
+    realLifeUses: 'Convertidores catalíticos (escapes de autos), electrónica, odontología y joyería ("oro blanco").',
+    gridColumn: '10',
+    gridRow: '5'
+  },
+  {
+    atomicNumber: 47,
+    symbol: 'Ag',
+    name: 'Plata',
+    atomicMass: '107.87',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1628151015968-3a4429e9ef04?q=80&w=1000&auto=format&fit=crop',
+    description: 'Metal blanco brillante. Tiene la mayor conductividad eléctrica y térmica de todos los metales.',
+    naturalOccurrence: 'Se encuentra nativa y en minerales como la argentita.',
+    realLifeUses: 'Joyería, electrónica, paneles solares, espejos, cubiertos y monedas.',
+    gridColumn: '11',
+    gridRow: '5'
+  },
+  {
+    atomicNumber: 48,
+    symbol: 'Cd',
+    name: 'Cadmio',
+    atomicMass: '112.41',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1601247065963-c7e624c47144?q=80&w=1000&auto=format&fit=crop', // Paint pigment yellow/orange
+    description: 'Metal blando, blanco azulado y tóxico. Similar al zinc.',
+    naturalOccurrence: 'Subproducto de la minería del zinc.',
+    realLifeUses: 'Baterías recargables (Ni-Cd), pigmentos amarillos/naranjas brillantes y recubrimientos.',
+    gridColumn: '12',
+    gridRow: '5'
+  },
+  {
+    atomicNumber: 49,
+    symbol: 'In',
+    name: 'Indio',
+    atomicMass: '114.82',
+    classification: 'post-transition metal',
+    image: 'https://images.unsplash.com/photo-1620072084793-11357f884a44?q=80&w=1000&auto=format&fit=crop', // Touchscreen closeup
+    description: 'Metal muy blando que se puede cortar con un cuchillo. Clave para la era táctil.',
+    naturalOccurrence: 'Raro, se obtiene del procesamiento de zinc.',
+    realLifeUses: 'Pantallas táctiles (óxido de indio y estaño), soldaduras sin plomo y microchips.',
+    gridColumn: '13',
+    gridRow: '5'
+  },
+  {
+    atomicNumber: 50,
+    symbol: 'Sn',
+    name: 'Estaño',
+    atomicMass: '118.71',
+    classification: 'post-transition metal',
+    image: 'https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?q=80&w=1000&auto=format&fit=crop', // Cans/Soldering
+    description: 'Metal plateado que no se oxida fácilmente. Al doblarlo emite un "grito" característico.',
+    naturalOccurrence: 'Principalmente del mineral casiterita.',
+    realLifeUses: 'Recubrimiento de latas de comida, soldadura para electrónica y aleaciones como el bronce.',
+    gridColumn: '14',
+    gridRow: '5'
+  },
+  {
+    atomicNumber: 51,
+    symbol: 'Sb',
+    name: 'Antimonio',
+    atomicMass: '121.76',
+    classification: 'metalloid',
+    image: 'https://images.unsplash.com/photo-1589182373726-e4f658ab50f0?q=80&w=1000&auto=format&fit=crop', // Grey mineral crystal
+    description: 'Metaloide gris y quebradizo. Se ha usado como cosmético (kohl) desde la antigüedad.',
+    naturalOccurrence: 'Mineral estibina.',
+    realLifeUses: 'Retardantes de llama para ropa, baterías de plomo-ácido y balas trazadoras.',
+    gridColumn: '15',
+    gridRow: '5'
+  },
+  {
+    atomicNumber: 52,
+    symbol: 'Te',
+    name: 'Telurio',
+    atomicMass: '127.60',
+    classification: 'metalloid',
+    image: 'https://images.unsplash.com/photo-1549419168-b7692ae82c0f?q=80&w=1000&auto=format&fit=crop', // Solar panel surface
+    description: 'Metaloide raro y plateado. Tiene olor a ajo cuando se quema o es absorbido por el cuerpo.',
+    naturalOccurrence: 'A veces nativo, o combinado con oro (calaverita).',
+    realLifeUses: 'Paneles solares de película delgada, discos Blu-ray regrabables y vulcanización de caucho.',
+    gridColumn: '16',
+    gridRow: '5'
+  },
+  {
+    atomicNumber: 53,
+    symbol: 'I',
+    name: 'Yodo',
+    atomicMass: '126.90',
+    classification: 'halogen',
+    image: 'https://images.unsplash.com/photo-1596522354195-e84e9c0a5d7e?q=80&w=1000&auto=format&fit=crop', // Medical iodine/purple vapor
+    description: 'Sólido negro-azulado que sublima en un hermoso vapor violeta. Esencial para la tiroides.',
+    naturalOccurrence: 'Se encuentra en algas marinas y salmueras.',
+    realLifeUses: 'Desinfectante de heridas, aditivo en sal de mesa (para prevenir bocio) y contrastes médicos.',
+    gridColumn: '17',
+    gridRow: '5'
+  },
+  {
+    atomicNumber: 54,
+    symbol: 'Xe',
+    name: 'Xenón',
+    atomicMass: '131.29',
+    classification: 'noble gas',
+    image: 'https://images.unsplash.com/photo-1518331497276-80f4f9547b7c?q=80&w=1000&auto=format&fit=crop', // Ion thruster/blue light
+    description: 'Gas noble pesado y raro. Produce una luz azul brillante o blanca intensa.',
+    naturalOccurrence: 'Traza extremadamente pequeña en la atmósfera.',
+    realLifeUses: 'Flashes de cámaras de alta velocidad, faros de autos de lujo, propulsores iónicos espaciales y anestesia.',
+    gridColumn: '18',
+    gridRow: '5'
+  },
+
+  // Period 6
+  {
+    atomicNumber: 55,
+    symbol: 'Cs',
+    name: 'Cesio',
+    atomicMass: '132.91',
+    classification: 'alkali metal',
+    image: 'https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?q=80&w=1000&auto=format&fit=crop', // Clock mechanism
+    description: 'Metal dorado y líquido a temperatura ambiente cálida. Es el más reactivo de todos los metales.',
+    naturalOccurrence: 'Mineral polucita.',
+    realLifeUses: 'Relojes atómicos (definen el segundo oficial), fluidos de perforación petrolera y gps.',
+    gridColumn: '1',
+    gridRow: '6'
+  },
+  {
+    atomicNumber: 56,
+    symbol: 'Ba',
+    name: 'Bario',
+    atomicMass: '137.33',
+    classification: 'alkaline earth metal',
+    image: 'https://images.unsplash.com/photo-1599423300746-b62533397364?q=80&w=1000&auto=format&fit=crop', // Medical Xray
+    description: 'Metal blando y pesado. Sus compuestos se usan para dar color verde al fuego.',
+    naturalOccurrence: 'Mineral barita (sulfato de bario).',
+    realLifeUses: '"Papilla de bario" para radiografías estomacales, fuegos artificiales verdes y lodo de perforación.',
+    gridColumn: '2',
+    gridRow: '6'
+  },
+  // Lanthanides (Row 8, inserted via logic in UI, defined here)
+  {
+    atomicNumber: 57,
+    symbol: 'La',
+    name: 'Lantano',
+    atomicMass: '138.91',
+    classification: 'lanthanide',
+    image: 'https://images.unsplash.com/photo-1516724562728-afc824a36e84?q=80&w=1000&auto=format&fit=crop', // Camera lens
+    description: 'El primero de las tierras raras. Metal blando y plateado.',
+    naturalOccurrence: 'Minerales de tierras raras como monacita y bastnasita.',
+    realLifeUses: 'Lentes de cámaras de alta calidad, baterías de autos híbridos (NiMH) y piedras de encendedor.',
+    gridColumn: '3',
+    gridRow: '8'
+  },
+  {
+    atomicNumber: 58,
+    symbol: 'Ce',
+    name: 'Cerio',
+    atomicMass: '140.12',
+    classification: 'lanthanide',
+    image: 'https://images.unsplash.com/photo-1618218167353-8d69f36f6d63?q=80&w=1000&auto=format&fit=crop', // Spark/flint
+    description: 'La tierra rara más abundante. Produce chispas fácilmente al golpearse.',
+    naturalOccurrence: 'Tan abundante como el cobre, se encuentra en varios minerales.',
+    realLifeUses: 'Piedras de encendedor (ferrocerio), pulido de vidrio, catalizadores y LEDs blancos.',
+    gridColumn: '4',
+    gridRow: '8'
+  },
+  {
+    atomicNumber: 59,
+    symbol: 'Pr',
+    name: 'Praseodimio',
+    atomicMass: '140.91',
+    classification: 'lanthanide',
+    image: 'https://images.unsplash.com/photo-1618331835717-801e976710b2?q=80&w=1000&auto=format&fit=crop', // Welder goggles
+    description: 'Metal blando de color amarillento. Sus sales son verdes.',
+    naturalOccurrence: 'Junto con otras tierras raras en la monacita.',
+    realLifeUses: 'Gafas de seguridad para soldadores (filtra luz amarilla), imanes de alta potencia y láseres.',
+    gridColumn: '5',
+    gridRow: '8'
+  },
+  {
+    atomicNumber: 60,
+    symbol: 'Nd',
+    name: 'Neodimio',
+    atomicMass: '144.24',
+    classification: 'lanthanide',
+    image: 'https://images.unsplash.com/photo-1582236353683-149eb0503f87?q=80&w=1000&auto=format&fit=crop', // Magnets
+    description: 'Metal que crea los imanes permanentes más fuertes conocidos.',
+    naturalOccurrence: 'Minerales de tierras raras.',
+    realLifeUses: 'Imanes para discos duros, motores eléctricos, auriculares, altavoces y micrófonos.',
+    gridColumn: '6',
+    gridRow: '8'
+  },
+  {
+    atomicNumber: 61,
+    symbol: 'Pm',
+    name: 'Prometio',
+    atomicMass: '[145]',
+    classification: 'lanthanide',
+    image: 'https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=1000&auto=format&fit=crop', // Glowing paint concept
+    description: 'El único lantánido radiactivo. Brilla en la oscuridad por su radiactividad.',
+    naturalOccurrence: 'Extremadamente raro en la naturaleza; se produce en reactores.',
+    realLifeUses: 'Baterías nucleares para marcapasos y sondas espaciales, pintura luminosa.',
+    gridColumn: '7',
+    gridRow: '8'
+  },
+  {
+    atomicNumber: 62,
+    symbol: 'Sm',
+    name: 'Samario',
+    atomicMass: '150.36',
+    classification: 'lanthanide',
+    image: 'https://images.unsplash.com/photo-1606766467389-9833cb9b4e54?q=80&w=1000&auto=format&fit=crop', // Electric guitar pickup
+    description: 'Metal duro y plateado. Estable en el aire seco.',
+    naturalOccurrence: 'Minerales como la samarskita.',
+    realLifeUses: 'Imanes que resisten altas temperaturas, pastillas de guitarra eléctrica y tratamiento del cáncer.',
+    gridColumn: '8',
+    gridRow: '8'
+  },
+  {
+    atomicNumber: 63,
+    symbol: 'Eu',
+    name: 'Europio',
+    atomicMass: '151.96',
+    classification: 'lanthanide',
+    image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1000&auto=format&fit=crop', // TV screen pixels
+    description: 'El más reactivo de las tierras raras. Brilla intensamente bajo luz UV.',
+    naturalOccurrence: 'Minerales de tierras raras.',
+    realLifeUses: 'Fósforos rojos en pantallas de TV y monitores, tintas de seguridad en billetes de Euro.',
+    gridColumn: '9',
+    gridRow: '8'
+  },
+  {
+    atomicNumber: 64,
+    symbol: 'Gd',
+    name: 'Gadolinio',
+    atomicMass: '157.25',
+    classification: 'lanthanide',
+    image: 'https://images.unsplash.com/photo-1530497610245-94d3c16cda28?q=80&w=1000&auto=format&fit=crop', // MRI Machine
+    description: 'Metal con propiedades magnéticas únicas.',
+    naturalOccurrence: 'Mineral gadolinita.',
+    realLifeUses: 'Agentes de contraste para resonancias magnéticas (MRI) y almacenamiento de datos.',
+    gridColumn: '10',
+    gridRow: '8'
+  },
+  {
+    atomicNumber: 65,
+    symbol: 'Tb',
+    name: 'Terbio',
+    atomicMass: '158.93',
+    classification: 'lanthanide',
+    image: 'https://images.unsplash.com/photo-1515286576856-78b171f1146c?q=80&w=1000&auto=format&fit=crop', // Green light/screen
+    description: 'Metal plateado, blando y dúctil.',
+    naturalOccurrence: 'En tierras raras.',
+    realLifeUses: 'Fósforos verdes para pantallas, lámparas fluorescentes y actuadores de sonar (Terfenol-D).',
+    gridColumn: '11',
+    gridRow: '8'
+  },
+  {
+    atomicNumber: 66,
+    symbol: 'Dy',
+    name: 'Disprosio',
+    atomicMass: '162.50',
+    classification: 'lanthanide',
+    image: 'https://images.unsplash.com/photo-1588508065123-287b28e013da?q=80&w=1000&auto=format&fit=crop', // Hard drive internals
+    description: 'Metal blando y plateado, con alta susceptibilidad magnética.',
+    naturalOccurrence: 'Minerales como xenotima.',
+    realLifeUses: 'Discos duros, turbinas eólicas, motores de coches eléctricos e iluminación láser.',
+    gridColumn: '12',
+    gridRow: '8'
+  },
+  {
+    atomicNumber: 67,
+    symbol: 'Ho',
+    name: 'Holmio',
+    atomicMass: '164.93',
+    classification: 'lanthanide',
+    image: 'https://images.unsplash.com/photo-1579165466741-7f35a4755657?q=80&w=1000&auto=format&fit=crop', // Laser surgery
+    description: 'Tiene el momento magnético más alto de cualquier elemento natural.',
+    naturalOccurrence: 'Tierras raras.',
+    realLifeUses: 'Láseres médicos para cirugía (romper cálculos renales), imanes y calibración nuclear.',
+    gridColumn: '13',
+    gridRow: '8'
+  },
+  {
+    atomicNumber: 68,
+    symbol: 'Er',
+    name: 'Erbio',
+    atomicMass: '167.26',
+    classification: 'lanthanide',
+    image: 'https://images.unsplash.com/photo-1544941926-0e7d69dc2a17?q=80&w=1000&auto=format&fit=crop', // Fiber optics cable
+    description: 'Metal plateado cuyas sales son de color rosa.',
+    naturalOccurrence: 'Tierras raras.',
+    realLifeUses: 'Amplificadores de fibra óptica (internet), láseres para dermatología y gafas de sol rosas.',
+    gridColumn: '14',
+    gridRow: '8'
+  },
+  {
+    atomicNumber: 69,
+    symbol: 'Tm',
+    name: 'Tulio',
+    atomicMass: '168.93',
+    classification: 'lanthanide',
+    image: 'https://images.unsplash.com/photo-1518152006812-edab29b069ac?q=80&w=1000&auto=format&fit=crop', // Xray machine portable
+    description: 'El más raro de los lantánidos comunes. Metal gris plateado.',
+    naturalOccurrence: 'Muy escaso en minerales de tierras raras.',
+    realLifeUses: 'Máquinas de rayos X portátiles (usando tulio radiactivo) y láseres quirúrgicos.',
+    gridColumn: '15',
+    gridRow: '8'
+  },
+  {
+    atomicNumber: 70,
+    symbol: 'Yb',
+    name: 'Iterbio',
+    atomicMass: '173.05',
+    classification: 'lanthanide',
+    image: 'https://images.unsplash.com/photo-1516937941348-c09645f31e88?q=80&w=1000&auto=format&fit=crop', // Stainless steel tools
+    description: 'Metal blando y dúctil.',
+    naturalOccurrence: 'Tierras raras.',
+    realLifeUses: 'Láseres industriales de alta potencia, relojes atómicos ultraprecisos y aditivo en acero inoxidable.',
+    gridColumn: '16',
+    gridRow: '8'
+  },
+  {
+    atomicNumber: 71,
+    symbol: 'Lu',
+    name: 'Lutecio',
+    atomicMass: '174.97',
+    classification: 'lanthanide',
+    image: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=1000&auto=format&fit=crop', // PET Scan
+    description: 'El último de los lantánidos, muy denso y difícil de separar.',
+    naturalOccurrence: 'El más caro de obtener de las tierras raras.',
+    realLifeUses: 'Detectores para escáneres PET (cáncer), datación de meteoritos y catalizadores de refinería.',
+    gridColumn: '17',
+    gridRow: '8'
+  },
+
+  // Back to Period 6 Main Block
+  {
+    atomicNumber: 72,
+    symbol: 'Hf',
+    name: 'Hafnio',
+    atomicMass: '178.49',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1626266616056-5917452d3a77?q=80&w=1000&auto=format&fit=crop', // Nuclear reactor rods
+    description: 'Metal brillante similar al circonio. Absorbe neutrones vorazmente.',
+    naturalOccurrence: 'Siempre mezclado con circonio en minerales.',
+    realLifeUses: 'Barras de control en reactores nucleares (submarinos), chips de procesadores Intel y antorchas de plasma.',
+    gridColumn: '4',
+    gridRow: '6'
+  },
+  {
+    atomicNumber: 73,
+    symbol: 'Ta',
+    name: 'Tantalio',
+    atomicMass: '180.95',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1511367461989-f85a21fda167?q=80&w=1000&auto=format&fit=crop', // Smartphone circuit
+    description: 'Metal gris azulado, denso y extremadamente resistente a la corrosión.',
+    naturalOccurrence: 'Mineral coltan (columbita-tantalita).',
+    realLifeUses: 'Condensadores en casi todos los teléfonos móviles y laptops, implantes óseos.',
+    gridColumn: '5',
+    gridRow: '6'
+  },
+  {
+    atomicNumber: 74,
+    symbol: 'W',
+    name: 'Wolframio',
+    atomicMass: '183.84',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1605333552093-5498e987c2b0?q=80&w=1000&auto=format&fit=crop', // Lightbulb filament
+    description: 'El metal con el punto de fusión más alto de todos (3422°C). Muy denso.',
+    naturalOccurrence: 'Minerales como la wolframita y scheelita.',
+    realLifeUses: 'Filamentos de bombillas, herramientas de corte industriales, dardos y blindajes.',
+    gridColumn: '6',
+    gridRow: '6'
+  },
+  {
+    atomicNumber: 75,
+    symbol: 'Re',
+    name: 'Renio',
+    atomicMass: '186.21',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?q=80&w=1000&auto=format&fit=crop', // Jet engine turbine
+    description: 'Metal muy raro y denso con un punto de fusión extremadamente alto.',
+    naturalOccurrence: 'Subproducto de la minería de molibdeno y cobre.',
+    realLifeUses: 'Motores de aviones a reacción (superaleaciones), termopares y filamentos de espectrómetros.',
+    gridColumn: '7',
+    gridRow: '6'
+  },
+  {
+    atomicNumber: 76,
+    symbol: 'Os',
+    name: 'Osmio',
+    atomicMass: '190.23',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?q=80&w=1000&auto=format&fit=crop', // Fountain pen tip
+    description: 'El elemento natural más denso de todos. Es un metal duro y quebradizo.',
+    naturalOccurrence: 'Aleado con platino en arenas de ríos.',
+    realLifeUses: 'Puntas de bolígrafos de alta gama, agujas de fonógrafo y contactos eléctricos.',
+    gridColumn: '8',
+    gridRow: '6'
+  },
+  {
+    atomicNumber: 77,
+    symbol: 'Ir',
+    name: 'Iridio',
+    atomicMass: '192.22',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1628151015694-81498b375b43?q=80&w=1000&auto=format&fit=crop', // Spark plug
+    description: 'El metal más resistente a la corrosión conocido. Muy denso y duro.',
+    naturalOccurrence: 'Famoso por encontrarse en la capa geológica del asteroide que extinguió a los dinosaurios.',
+    realLifeUses: 'Bujías de alto rendimiento, crisoles para altas temperaturas y patrones de medida.',
+    gridColumn: '9',
+    gridRow: '6'
+  },
+  {
+    atomicNumber: 78,
+    symbol: 'Pt',
+    name: 'Platino',
+    atomicMass: '195.08',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1572916298583-047b1981df52?q=80&w=1000&auto=format&fit=crop', // Platinum ring
+    description: 'Metal precioso, denso, maleable y muy valioso.',
+    naturalOccurrence: 'Pepitas nativas y en minerales de sulfuro en Sudáfrica y Rusia.',
+    realLifeUses: 'Joyería de prestigio, convertidores catalíticos, medicamentos contra el cáncer y marcapasos.',
+    gridColumn: '10',
+    gridRow: '6'
+  },
+  {
+    atomicNumber: 79,
+    symbol: 'Au',
+    name: 'Oro',
+    atomicMass: '196.97',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1610375461246-83648970a2c5?q=80&w=1000&auto=format&fit=crop',
+    description: 'El metal más maleable y deseado de la historia. No se oxida ni pierde brillo.',
+    naturalOccurrence: 'Vetas de cuarzo, pepitas en ríos y depósitos subterráneos.',
+    realLifeUses: 'Joyería, lingotes de inversión, conectores electrónicos fiables (no se corroen) y dientes.',
+    gridColumn: '11',
+    gridRow: '6'
+  },
+  {
+    atomicNumber: 80,
+    symbol: 'Hg',
+    name: 'Mercurio',
+    atomicMass: '200.59',
+    classification: 'transition metal',
+    image: 'https://images.unsplash.com/photo-1622359570956-f08a90101b0f?q=80&w=1000&auto=format&fit=crop',
+    description: 'El único metal líquido a temperatura ambiente. Pesado y muy tóxico.',
+    naturalOccurrence: 'Principalmente del mineral cinabrio (rojo).',
+    realLifeUses: 'Termómetros (antiguos), lámparas fluorescentes, empastes dentales (amalgamas) y espejos de telescopios.',
+    gridColumn: '12',
+    gridRow: '6'
+  },
+  {
+    atomicNumber: 81,
+    symbol: 'Tl',
+    name: 'Talio',
+    atomicMass: '204.38',
+    classification: 'post-transition metal',
+    image: 'https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?q=80&w=1000&auto=format&fit=crop', // Poison symbol/rodenticide
+    description: 'Metal blando y gris, infame por ser un veneno indetectable.',
+    naturalOccurrence: 'Minerales de sulfuro.',
+    realLifeUses: 'Veneno para ratas (prohibido ahora), termómetros de bajo rango, medicina nuclear y óptica infrarroja.',
+    gridColumn: '13',
+    gridRow: '6'
+  },
+  {
+    atomicNumber: 82,
+    symbol: 'Pb',
+    name: 'Plomo',
+    atomicMass: '207.2',
+    classification: 'post-transition metal',
+    image: 'https://images.unsplash.com/photo-1619548480789-08200f6825c0?q=80&w=1000&auto=format&fit=crop',
+    description: 'Metal pesado, blando y tóxico. Bloquea bien la radiación.',
+    naturalOccurrence: 'Mineral galena.',
+    realLifeUses: 'Baterías de autos, protección contra rayos X, balas y pesos de pesca.',
+    gridColumn: '14',
+    gridRow: '6'
+  },
+  {
+    atomicNumber: 83,
+    symbol: 'Bi',
+    name: 'Bismuto',
+    atomicMass: '208.98',
+    classification: 'post-transition metal',
+    image: 'https://images.unsplash.com/photo-1560195503-4c575d315270?q=80&w=1000&auto=format&fit=crop', // Rainbow bismuth crystal
+    description: 'Metal frágil con hermosos cristales iridiscentes tipo arcoíris. Sorprendentemente no es tóxico.',
+    naturalOccurrence: 'Mineral bismutina y nativo.',
+    realLifeUses: 'Medicamentos estomacales (Pepto-Bismol), cosméticos y sustituto no tóxico del plomo.',
+    gridColumn: '15',
+    gridRow: '6'
+  },
+  {
+    atomicNumber: 84,
+    symbol: 'Po',
+    name: 'Polonio',
+    atomicMass: '[209]',
+    classification: 'metalloid',
+    image: 'https://images.unsplash.com/photo-1618588507085-c79565432917?q=80&w=1000&auto=format&fit=crop', // Anti-static brush
+    description: 'Elemento altamente radiactivo y letal descubierto por Marie Curie.',
+    naturalOccurrence: 'Trazas minúsculas en mineral de uranio.',
+    realLifeUses: 'Cepillos antiestáticos industriales, fuentes de calor para satélites y veneno de espías.',
+    gridColumn: '16',
+    gridRow: '6'
+  },
+  {
+    atomicNumber: 85,
+    symbol: 'At',
+    name: 'Astato',
+    atomicMass: '[210]',
+    classification: 'halogen',
+    image: 'https://images.unsplash.com/photo-1614730341194-75c60740a270?q=80&w=1000&auto=format&fit=crop', // Radioactive abstract
+    description: 'El elemento natural más raro de la Tierra (menos de 30g en todo el planeta). Muy radiactivo.',
+    naturalOccurrence: 'Producto efímero de la desintegración del uranio.',
+    realLifeUses: 'Investigación en medicina nuclear para tratar cáncer (terapia alfa dirigida).',
+    gridColumn: '17',
+    gridRow: '6'
+  },
+  {
+    atomicNumber: 86,
+    symbol: 'Rn',
+    name: 'Radón',
+    atomicMass: '[222]',
+    classification: 'noble gas',
+    image: 'https://images.unsplash.com/photo-1579546929518-9e396f3cc809?q=80&w=1000&auto=format&fit=crop', // Basement/hazmat
+    description: 'Gas noble radiactivo, pesado e invisible. Se acumula en sótanos.',
+    naturalOccurrence: 'Surge de la descomposición natural del radio en el suelo y rocas.',
+    realLifeUses: 'Tratamiento de cáncer (antiguamente), predicción de terremotos y balnearios radiactivos (controvertido).',
+    gridColumn: '18',
+    gridRow: '6'
+  },
+
+  // Period 7
+  {
+    atomicNumber: 87,
+    symbol: 'Fr',
+    name: 'Francio',
+    atomicMass: '[223]',
+    classification: 'alkali metal',
+    image: 'https://images.unsplash.com/photo-1533230332398-75172288d651?q=80&w=1000&auto=format&fit=crop', // Lab explosion/danger
+    description: 'El metal alcalino más pesado y raro. Altamente inestable y explosivo en agua (teóricamente).',
+    naturalOccurrence: 'Trazas efímeras en minerales de uranio.',
+    realLifeUses: 'Solo investigación científica básica; desaparece demasiado rápido para usarse.',
+    gridColumn: '1',
+    gridRow: '7'
+  },
+  {
+    atomicNumber: 88,
+    symbol: 'Ra',
+    name: 'Radio',
+    atomicMass: '[226]',
+    classification: 'alkaline earth metal',
+    image: 'https://images.unsplash.com/photo-1520697968532-65df934c9c14?q=80&w=1000&auto=format&fit=crop', // Glowing clock dial
+    description: 'Metal radiactivo que brilla verde en la oscuridad. Famoso por las "Chicas del Radio".',
+    naturalOccurrence: 'En minerales de uranio como la pechblenda.',
+    realLifeUses: 'Antiguamente en relojes luminosos y pasta de dientes (¡peligroso!). Hoy, medicina nuclear.',
+    gridColumn: '2',
+    gridRow: '7'
+  },
+  // Actinides (Row 9)
+  {
+    atomicNumber: 89,
+    symbol: 'Ac',
+    name: 'Actinio',
+    atomicMass: '[227]',
+    classification: 'actinide',
+    image: 'https://images.unsplash.com/photo-1576086213369-97a306d36557?q=80&w=1000&auto=format&fit=crop', // Blue glow radiation
+    description: 'Metal radiactivo que brilla con una luz azul pálida en la oscuridad.',
+    naturalOccurrence: 'Trazas en mineral de uranio.',
+    realLifeUses: 'Inmunoterapia contra el cáncer y fuente de neutrones.',
+    gridColumn: '3',
+    gridRow: '9'
+  },
+  {
+    atomicNumber: 90,
+    symbol: 'Th',
+    name: 'Torio',
+    atomicMass: '232.04',
+    classification: 'actinide',
+    image: 'https://images.unsplash.com/photo-1596566795499-270b79873426?q=80&w=1000&auto=format&fit=crop', // Gas mantle/lantern
+    description: 'Metal radiactivo abundante con enorme potencial energético.',
+    naturalOccurrence: 'Mineral monacita (arenas negras).',
+    realLifeUses: 'Mantos para lámparas de gas (camping), soldadura TIG, lentes de cámara y futuro combustible nuclear.',
+    gridColumn: '4',
+    gridRow: '9'
+  },
+  {
+    atomicNumber: 91,
+    symbol: 'Pa',
+    name: 'Protactinio',
+    atomicMass: '231.04',
+    classification: 'actinide',
+    image: 'https://images.unsplash.com/photo-1518152006812-edab29b069ac?q=80&w=1000&auto=format&fit=crop', // Rare mineral
+    description: 'Metal denso, gris plateado y muy tóxico/radiactivo.',
+    naturalOccurrence: 'Muy escaso, en minerales de uranio.',
+    realLifeUses: 'Principalmente investigación científica debido a su escasez y peligro.',
+    gridColumn: '5',
+    gridRow: '9'
+  },
+  {
+    atomicNumber: 92,
+    symbol: 'U',
+    name: 'Uranio',
+    atomicMass: '238.03',
+    classification: 'actinide',
+    image: 'https://images.unsplash.com/photo-1618485243881-5915d0483863?q=80&w=1000&auto=format&fit=crop',
+    description: 'Metal denso y radiactivo. El combustible principal de la energía nuclear.',
+    naturalOccurrence: 'Minerales como la pechblenda y la uraninita.',
+    realLifeUses: 'Combustible para centrales nucleares, armas atómicas, blindaje de tanques y contrapesos de aviones.',
+    gridColumn: '6',
+    gridRow: '9'
+  },
+  {
+    atomicNumber: 93,
+    symbol: 'Np',
+    name: 'Neptunio',
+    atomicMass: '[237]',
+    classification: 'actinide',
+    image: 'https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?q=80&w=1000&auto=format&fit=crop', // Nuclear waste
+    description: 'El primer elemento transuránico sintético (aunque existen trazas naturales).',
+    naturalOccurrence: 'Trazas ínfimas en uranio; principalmente subproducto de reactores.',
+    realLifeUses: 'Detectores de neutrones de alta energía e investigación nuclear.',
+    gridColumn: '7',
+    gridRow: '9'
+  },
+  {
+    atomicNumber: 94,
+    symbol: 'Pu',
+    name: 'Plutonio',
+    atomicMass: '[244]',
+    classification: 'actinide',
+    image: 'https://images.unsplash.com/photo-1596796285324-1925b6a71399?q=80&w=1000&auto=format&fit=crop', // Nuclear warhead concept
+    description: 'Metal radiactivo famoso, creado en reactores. Caliente al tacto por su radiación.',
+    naturalOccurrence: 'Prácticamente inexistente en la naturaleza.',
+    realLifeUses: 'Armas nucleares, combustible para reactores y fuentes de energía para sondas espaciales (como Voyager).',
+    gridColumn: '8',
+    gridRow: '9'
+  },
+  {
+    atomicNumber: 95,
+    symbol: 'Am',
+    name: 'Americio',
+    atomicMass: '[243]',
+    classification: 'actinide',
+    image: 'https://images.unsplash.com/photo-1533230332398-75172288d651?q=80&w=1000&auto=format&fit=crop', // Smoke detector
+    description: 'Elemento sintético radiactivo que salva vidas a diario.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Componente clave en los detectores de humo domésticos y medidores industriales.',
+    gridColumn: '9',
+    gridRow: '9'
+  },
+  {
+    atomicNumber: 96,
+    symbol: 'Cm',
+    name: 'Curio',
+    atomicMass: '[247]',
+    classification: 'actinide',
+    image: 'https://images.unsplash.com/photo-1579546929518-9e396f3cc809?q=80&w=1000&auto=format&fit=crop', // Mars rover
+    description: 'Metal radiactivo duro y plateado. Brilla púrpura en la oscuridad.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Fuentes de energía para marcapasos (antiguo) y espectrómetros en rovers de Marte.',
+    gridColumn: '10',
+    gridRow: '9'
+  },
+  {
+    atomicNumber: 97,
+    symbol: 'Bk',
+    name: 'Berkelio',
+    atomicMass: '[247]',
+    classification: 'actinide',
+    image: 'https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=1000&auto=format&fit=crop', // Cyclotron
+    description: 'Elemento radiactivo nombrado por Berkeley, California.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Principalmente para crear elementos aún más pesados como el Teneso.',
+    gridColumn: '11',
+    gridRow: '9'
+  },
+  {
+    atomicNumber: 98,
+    symbol: 'Cf',
+    name: 'Californio',
+    atomicMass: '[251]',
+    classification: 'actinide',
+    image: 'https://images.unsplash.com/photo-1628151016140-5e3e23933c02?q=80&w=1000&auto=format&fit=crop', // Metal detector
+    description: 'Un metal radiactivo increíblemente caro y potente emisor de neutrones.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Detectores de metales portátiles, escaneo de fallas en aviones y tratamiento de cáncer cervical.',
+    gridColumn: '12',
+    gridRow: '9'
+  },
+  {
+    atomicNumber: 99,
+    symbol: 'Es',
+    name: 'Einstenio',
+    atomicMass: '[252]',
+    classification: 'actinide',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Es',
+    description: 'Descubierto en los restos de la primera bomba de hidrógeno. Muy radiactivo.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'No tiene uso comercial; solo investigación básica sobre el átomo.',
+    gridColumn: '13',
+    gridRow: '9'
+  },
+  {
+    atomicNumber: 100,
+    symbol: 'Fm',
+    name: 'Fermio',
+    atomicMass: '[257]',
+    classification: 'actinide',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Fm',
+    description: 'El elemento más pesado que se puede crear bombardeando neutrones.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Puramente investigación científica.',
+    gridColumn: '14',
+    gridRow: '9'
+  },
+  {
+    atomicNumber: 101,
+    symbol: 'Md',
+    name: 'Mendelevio',
+    atomicMass: '[258]',
+    classification: 'actinide',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Md',
+    description: 'Nombrado en honor al padre de la tabla periódica. Solo se crean unos pocos átomos a la vez.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Investigación científica.',
+    gridColumn: '15',
+    gridRow: '9'
+  },
+  {
+    atomicNumber: 102,
+    symbol: 'No',
+    name: 'Nobelio',
+    atomicMass: '[259]',
+    classification: 'actinide',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=No',
+    description: 'Nombrado por Alfred Nobel. Es difícil de estudiar porque decae rápidamente.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Investigación científica.',
+    gridColumn: '16',
+    gridRow: '9'
+  },
+  {
+    atomicNumber: 103,
+    symbol: 'Lr',
+    name: 'Lawrencio',
+    atomicMass: '[266]',
+    classification: 'actinide',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Lr',
+    description: 'El último de los actínidos. Vive solo unas horas antes de desintegrarse.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Investigación científica sobre propiedades nucleares.',
+    gridColumn: '17',
+    gridRow: '9'
+  },
+
+  // Superheavies (Period 7 continued)
+  {
+    atomicNumber: 104,
+    symbol: 'Rf',
+    name: 'Rutherfordio',
+    atomicMass: '[267]',
+    classification: 'transition metal',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Rf',
+    description: 'Elemento superpesado y altamente radiactivo. Fue objeto de disputa durante la Guerra Fría.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Investigación científica.',
+    gridColumn: '4',
+    gridRow: '7'
+  },
+  {
+    atomicNumber: 105,
+    symbol: 'Db',
+    name: 'Dubnio',
+    atomicMass: '[268]',
+    classification: 'transition metal',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Db',
+    description: 'Nombrado por Dubna, Rusia. Vida media de unas pocas horas o minutos.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Investigación científica.',
+    gridColumn: '5',
+    gridRow: '7'
+  },
+  {
+    atomicNumber: 106,
+    symbol: 'Sg',
+    name: 'Seaborgio',
+    atomicMass: '[269]',
+    classification: 'transition metal',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Sg',
+    description: 'Único elemento nombrado en honor a una persona viva en ese momento (Glenn Seaborg).',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Investigación científica.',
+    gridColumn: '6',
+    gridRow: '7'
+  },
+  {
+    atomicNumber: 107,
+    symbol: 'Bh',
+    name: 'Bohrio',
+    atomicMass: '[270]',
+    classification: 'transition metal',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Bh',
+    description: 'Elemento superpesado efímero, nombrado por Niels Bohr.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Investigación científica.',
+    gridColumn: '7',
+    gridRow: '7'
+  },
+  {
+    atomicNumber: 108,
+    symbol: 'Hs',
+    name: 'Hassio',
+    atomicMass: '[277]',
+    classification: 'transition metal',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Hs',
+    description: 'Se espera que sea un metal plateado y volátil, pero solo existen unos pocos átomos.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Investigación científica.',
+    gridColumn: '8',
+    gridRow: '7'
+  },
+  {
+    atomicNumber: 109,
+    symbol: 'Mt',
+    name: 'Meitnerio',
+    atomicMass: '[278]',
+    classification: 'transition metal',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Mt',
+    description: 'Nombrado por Lise Meitner. Vida extremadamente corta.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Investigación científica.',
+    gridColumn: '9',
+    gridRow: '7'
+  },
+  {
+    atomicNumber: 110,
+    symbol: 'Ds',
+    name: 'Darmstadtio',
+    atomicMass: '[281]',
+    classification: 'transition metal',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Ds',
+    description: 'Creado en Darmstadt, Alemania. Un metal superpesado muy inestable.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Investigación científica.',
+    gridColumn: '10',
+    gridRow: '7'
+  },
+  {
+    atomicNumber: 111,
+    symbol: 'Rg',
+    name: 'Roentgenio',
+    atomicMass: '[282]',
+    classification: 'transition metal',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Rg',
+    description: 'Nombrado por el descubridor de los rayos X. Pertenece al grupo del oro/plata.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Investigación científica.',
+    gridColumn: '11',
+    gridRow: '7'
+  },
+  {
+    atomicNumber: 112,
+    symbol: 'Cn',
+    name: 'Copernicio',
+    atomicMass: '[285]',
+    classification: 'transition metal',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Cn',
+    description: 'Podría ser un metal líquido muy volátil a temperatura ambiente, como el mercurio.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Investigación científica.',
+    gridColumn: '12',
+    gridRow: '7'
+  },
+  {
+    atomicNumber: 113,
+    symbol: 'Nh',
+    name: 'Nihonio',
+    atomicMass: '[286]',
+    classification: 'post-transition metal',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Nh',
+    description: 'El primer elemento descubierto en Asia (Japón). Extremadamente inestable.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Investigación científica.',
+    gridColumn: '13',
+    gridRow: '7'
+  },
+  {
+    atomicNumber: 114,
+    symbol: 'Fl',
+    name: 'Flerovio',
+    atomicMass: '[289]',
+    classification: 'post-transition metal',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Fl',
+    description: 'Elemento superpesado que podría tener propiedades de gas noble.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Investigación científica.',
+    gridColumn: '14',
+    gridRow: '7'
+  },
+  {
+    atomicNumber: 115,
+    symbol: 'Mc',
+    name: 'Moscovio',
+    atomicMass: '[290]',
+    classification: 'post-transition metal',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Mc',
+    description: 'Elemento efímero descubierto en colaboración Rusia-EEUU.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Investigación científica.',
+    gridColumn: '15',
+    gridRow: '7'
+  },
+  {
+    atomicNumber: 116,
+    symbol: 'Lv',
+    name: 'Livermorio',
+    atomicMass: '[293]',
+    classification: 'post-transition metal',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Lv',
+    description: 'Nombrado por el Laboratorio Nacional Lawrence Livermore.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Investigación científica.',
+    gridColumn: '16',
+    gridRow: '7'
+  },
+  {
+    atomicNumber: 117,
+    symbol: 'Ts',
+    name: 'Teneso',
+    atomicMass: '[294]',
+    classification: 'halogen',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Ts',
+    description: 'El segundo elemento más pesado conocido. Se comporta como un halógeno pero metálico.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Investigación científica.',
+    gridColumn: '17',
+    gridRow: '7'
+  },
+  {
+    atomicNumber: 118,
+    symbol: 'Og',
+    name: 'Oganesón',
+    atomicMass: '[294]',
+    classification: 'noble gas',
+    image: 'https://placehold.co/1000x800/1e293b/FFFFFF/png?text=Og',
+    description: 'El elemento más pesado de la tabla periódica. Podría ser un gas noble sólido o semiconductor.',
+    naturalOccurrence: 'Sintético.',
+    realLifeUses: 'Frontera actual de la física nuclear; solo se han detectado unos pocos átomos.',
+    gridColumn: '18',
+    gridRow: '7'
+  }
+];

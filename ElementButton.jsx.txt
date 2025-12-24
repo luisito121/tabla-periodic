@@ -1,0 +1,63 @@
+import React from 'react';
+import { motion } from 'framer-motion';
+import { getElementColor } from '@/utils/elementColors';
+
+const ElementButton = ({ element, onClick, style }) => {
+  const baseColor = getElementColor(element.classification);
+
+  return (
+    <motion.button
+      whileHover={{ 
+        y: -6,
+        scale: 1.1,
+        zIndex: 50,
+        transition: { type: "spring", stiffness: 300, damping: 15 }
+      }}
+      whileTap={{ scale: 0.95, y: 0 }}
+      onClick={onClick}
+      style={style}
+      className="relative h-16 md:h-20 w-full rounded-xl transition-all duration-300 group perspective-1000"
+    >
+      {/* 3D Cube Body */}
+      <div 
+        className="absolute inset-0 rounded-xl shadow-lg"
+        style={{ 
+          backgroundColor: baseColor,
+          boxShadow: `
+            inset 0 1px 1px rgba(255,255,255,0.4),
+            inset 0 -2px 4px rgba(0,0,0,0.1),
+            0 4px 6px -1px rgba(0, 0, 0, 0.3),
+            0 2px 0px 0px rgba(0,0,0,0.2)
+          `,
+          borderBottom: '4px solid rgba(0,0,0,0.15)',
+          borderRight: '2px solid rgba(0,0,0,0.1)'
+        }}
+      />
+      
+      {/* Top Gloss/Highlight - Makes it look curved and plastic/shiny */}
+      <div className="absolute inset-x-0 top-0 h-2/3 bg-gradient-to-b from-white/20 via-white/5 to-transparent rounded-t-xl" />
+
+      {/* Content */}
+      <div className="relative h-full flex flex-col items-center justify-between py-1.5 px-1 text-white z-10 pointer-events-none">
+        <div className="w-full flex justify-between items-start">
+          <span className="text-[10px] md:text-xs font-bold opacity-90 drop-shadow-md font-mono">
+            {element.atomicNumber}
+          </span>
+          <span className="text-[7px] md:text-[8px] opacity-75 drop-shadow-md font-mono tracking-tighter">
+            {element.atomicMass}
+          </span>
+        </div>
+        
+        <span className="text-2xl md:text-3xl font-black drop-shadow-[0_2px_2px_rgba(0,0,0,0.3)] tracking-tight -mt-1">
+          {element.symbol}
+        </span>
+        
+        <span className="text-[8px] md:text-[9px] font-bold opacity-95 truncate w-full text-center tracking-wide uppercase drop-shadow-sm">
+          {element.name}
+        </span>
+      </div>
+    </motion.button>
+  );
+};
+
+export default ElementButton;

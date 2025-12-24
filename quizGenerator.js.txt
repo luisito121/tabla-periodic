@@ -1,0 +1,126 @@
+// Translation map for internal English keys to Spanish display
+const classificationTranslations = {
+  'alkali metal': 'Metal Alcalino',
+  'alkaline earth metal': 'Metal Alcalinotérreo',
+  'transition metal': 'Metal de Transición',
+  'post-transition metal': 'Metal Post-Transición',
+  'metalloid': 'Metaloide',
+  'nonmetal': 'No Metal',
+  'halogen': 'Halógeno',
+  'noble gas': 'Gas Noble',
+  'lanthanide': 'Lantánido',
+  'actinide': 'Actínido',
+  'unknown': 'Desconocido'
+};
+
+export const generateQuizQuestions = (element) => {
+  const elementClassSpanish = classificationTranslations[element.classification] || element.classification;
+
+  const allQuestions = [
+    {
+      question: `¿Cuál es el símbolo químico de ${element.name}?`,
+      answers: [element.symbol, getRandomSymbol(element.symbol), getRandomSymbol(element.symbol), getRandomSymbol(element.symbol)],
+      correctAnswer: 0
+    },
+    {
+      question: `¿Cuál es el número atómico de ${element.name}?`,
+      answers: [element.atomicNumber.toString(), getRandomNumber(element.atomicNumber), getRandomNumber(element.atomicNumber), getRandomNumber(element.atomicNumber)],
+      correctAnswer: 0
+    },
+    {
+      question: `¿A qué clasificación pertenece ${element.name}?`,
+      answers: [
+        elementClassSpanish,
+        getRandomClassificationSpanish(element.classification),
+        getRandomClassificationSpanish(element.classification),
+        getRandomClassificationSpanish(element.classification)
+      ],
+      correctAnswer: 0
+    },
+    {
+      question: `¿Cuál es aproximadamente la masa atómica de ${element.name}?`,
+      answers: [
+        element.atomicMass.toString(), 
+        (parseFloat(element.atomicMass) + 10.5).toFixed(2), 
+        (Math.abs(parseFloat(element.atomicMass) - 5.2)).toFixed(2), 
+        (parseFloat(element.atomicMass) + 20.1).toFixed(2)
+      ],
+      correctAnswer: 0
+    },
+    {
+      question: `¿Cuál de estos es un uso real de ${element.name}?`,
+      answers: [
+        getRealUseExcerpt(element.realLifeUses),
+        "Se utiliza exclusivamente en experimentos espaciales",
+        "No tiene ningún uso conocido en la actualidad",
+        "Solo se usa en laboratorios militares secretos"
+      ],
+      correctAnswer: 0
+    }
+  ];
+
+  // Randomize questions order
+  const shuffledQuestions = shuffleArray(allQuestions);
+
+  // Randomize answers for each question and update correct index
+  return shuffledQuestions.map(q => {
+    // Ensure answers is always an array before processing
+    const answersArray = Array.isArray(q.answers) ? q.answers : [];
+    if (answersArray.length === 0) return q;
+
+    const { answers, correctAnswer } = shuffleAnswers(answersArray, q.correctAnswer);
+    return {
+      ...q,
+      answers,
+      correctAnswer
+    };
+  });
+};
+
+const getRealUseExcerpt = (text) => {
+  if (!text) return "Uso general en química.";
+  // Ensure we get a meaningful sentence, not just a cut off
+  const sentences = text.split('.');
+  if (sentences[0].length > 15) return sentences[0] + '.';
+  return text.length > 60 ? text.substring(0, 57) + '...' : text;
+};
+
+const shuffleArray = (array) => {
+  const newArray = [...array];
+  for (let i = newArray.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [newArray[i], newArray[j]] = [newArray[j], newArray[i]];
+  }
+  return newArray;
+};
+
+const shuffleAnswers = (answers, correctIndex) => {
+  const originalCorrectAnswer = answers[correctIndex];
+  const shuffled = shuffleArray(answers);
+  const newCorrectIndex = shuffled.indexOf(originalCorrectAnswer);
+  
+  return {
+    answers: shuffled,
+    correctAnswer: newCorrectIndex
+  };
+};
+
+const getRandomSymbol = (exclude) => {
+  const symbols = ['H', 'He', 'Li', 'Be', 'B', 'C', 'N', 'O', 'F', 'Ne', 'Na', 'Mg', 'Al', 'Si', 'P', 'S', 'Cl', 'Ar', 'K', 'Ca'];
+  const filtered = symbols.filter(s => s !== exclude);
+  return filtered[Math.floor(Math.random() * filtered.length)] || 'X';
+};
+
+const getRandomNumber = (exclude) => {
+  let num;
+  do {
+    num = Math.floor(Math.random() * 118) + 1;
+  } while (num.toString() === exclude.toString());
+  return num.toString();
+};
+
+const getRandomClassificationSpanish = (excludeKey) => {
+  const keys = Object.keys(classificationTranslations).filter(k => k !== 'unknown' && k !== excludeKey);
+  const randomKey = keys[Math.floor(Math.random() * keys.length)];
+  return classificationTranslations[randomKey];
+};

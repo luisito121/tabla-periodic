@@ -1,0 +1,41 @@
+import React from 'react';
+import { motion } from 'framer-motion';
+import { getElementColor } from '@/utils/elementColors';
+
+const classifications = [
+  { name: 'Metales Alcalinos', key: 'alkali metal' },
+  { name: 'Metales Alcalinotérreos', key: 'alkaline earth metal' },
+  { name: 'Metales de Transición', key: 'transition metal' },
+  { name: 'Metales Post-Transición', key: 'post-transition metal' },
+  { name: 'Metaloides', key: 'metalloid' },
+  { name: 'No Metales', key: 'nonmetal' },
+  { name: 'Halógenos', key: 'halogen' },
+  { name: 'Gases Nobles', key: 'noble gas' },
+  { name: 'Lantánidos', key: 'lanthanide' },
+  { name: 'Actínidos', key: 'actinide' },
+];
+
+const Legend = () => {
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      animate={{ opacity: 1, y: 0 }}
+      className="bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/20"
+    >
+      <h2 className="text-xl font-bold text-white mb-4 text-center">Clasificación de Elementos</h2>
+      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3">
+        {classifications.map((classification) => (
+          <div key={classification.key} className="flex items-center gap-2">
+            <div
+              className="w-8 h-8 rounded-md shadow-md flex-shrink-0"
+              style={{ backgroundColor: getElementColor(classification.key) }}
+            />
+            <span className="text-sm text-white">{classification.name}</span>
+          </div>
+        ))}
+      </div>
+    </motion.div>
+  );
+};
+
+export default Legend;
